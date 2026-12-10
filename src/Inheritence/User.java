@@ -1,4 +1,4 @@
-package Oops.Inheritence;
+package Inheritence;
 
 import java.util.Scanner;
 

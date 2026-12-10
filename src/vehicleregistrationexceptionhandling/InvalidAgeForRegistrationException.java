@@ -1,4 +1,4 @@
-package exceptionhandling.vehicleregistration;
+package vehicleregistrationexceptionhandling;
 
 public class InvalidAgeForRegistrationException extends Exception{
 
