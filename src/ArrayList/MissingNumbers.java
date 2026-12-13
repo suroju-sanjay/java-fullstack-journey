@@ -18,14 +18,10 @@ public class MissingNumbers {
 		System.out.println("missing numbers in array list");
 		int min = Collections.min(al);
 		int max = Collections.max(al);
-
 		for (int i = min; i <= max; i++) {
 			if (!al.contains(i)) {
-				
 			}
 			System.out.println(i);
-			
 		}
 	}
-
 }
