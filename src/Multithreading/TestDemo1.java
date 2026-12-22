@@ -1,6 +1,9 @@
 package Multithreading;
 
 import com.corejava.override;
+///Java does not support multiple Inheritance, 
+///If we extends Thread class, we will be missing one of the concept of oops.
+///Which is Inheritance 
 
 public class TestDemo1 extends Thread {
 
@@ -22,5 +25,4 @@ public class TestDemo1 extends Thread {
 			System.out.println("run " + i);
 		}
 	}
-
 }
