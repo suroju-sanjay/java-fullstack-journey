@@ -34,16 +34,19 @@ public class SumOfDigits {
 //	________
 //	    0
 	static int sumofdigits(int n) {
+		int count=0;
 		int sum=0;
 		int r=0;//for reminder
 		while(n>0) {
 			r=n%10;//123%10=r=3
-			
 			n=n/10;//123>>we get 123%10=3
 			sum=sum+r;
+			
+			count++;
+			
 		}
 		
-		
+		System.out.println("number of digits :"+count);
 		return sum;
 	}
 
