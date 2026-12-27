@@ -10,8 +10,7 @@ public class ArrayMinMaxFinder {
 		for (int a : numbers) {
 			if (a < min) {
 				min = a;
-			}
-			if (a > max) {
+			} else if (a > max) {
 				max = a;
 			}
 		}
