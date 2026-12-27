@@ -6,8 +6,13 @@ public class CalculateAverageMarks {
 		int[]marks= {99,98,97,96,95,94};
 		int sum=0;
 		int avg=0;
-		for(int m:marks) {
-			sum=sum+m;//99+98+97+96+95+94=579
+//		for(int m:marks) {
+//			sum=sum+m;//99+98+97+96+95+94=579
+//		}
+//		avg=sum/marks.length;
+//		another way
+		for(int i=0;i<marks.length;i++) {
+			sum=sum+marks[i];
 		}
 		avg=sum/marks.length;
 		
