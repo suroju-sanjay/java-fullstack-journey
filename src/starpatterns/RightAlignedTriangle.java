@@ -15,6 +15,7 @@ public class RightAlignedTriangle {
 //		for loop for stars
 			for (int k = 1; k <= i; k++) {
 				System.out.print("*");
+//				System.out.print(" *");   //for pyramid
 
 			}
 			System.out.println();
