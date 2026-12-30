@@ -8,7 +8,7 @@ public class BubbleSort {
 		int count1 = 0;
 		int count2 = 0;
 
-		int[] arr = { 6, 5, 4, 3, };
+		int[] arr = { 6, 5, 4, 3,};
 		int temp = 0;
 //		Arrays.sort(arr);
 		System.out.println("before sorting");
